@@ -800,7 +800,9 @@ def main():
         all_work.append(work)
         all_home.append(home)
         all_pops.append(pops)
-        if get_aux_files:
+    
+    if get_aux_files:
+        for state in states:
             print("    Loading jobs that cross state boundaries")
             with open(faux, 'r') as foo:
                 jobs_header = np.array(foo.readlines()[0].strip().split(','))
