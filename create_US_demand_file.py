@@ -452,9 +452,9 @@ def main():
     if isinstance(states, str):
         states = [states]
     states = [state.lower() for state in states]
-    year = cfg['year']
-    if (year < 2002) or (year > 2023):
-        raise ValueError("'year' must be in the range 2002-2023.\nReceived: "+str(year))  
+     = cfg['year']
+    if (year < 2002):
+        raise ValueError("'year' must be in the range 2002 or greater.\nReceived: "+str(year))  
 
     # Points that are not in the spot you want
     try:
