@@ -800,6 +800,10 @@ def main():
         all_work.append(work)
         all_home.append(home)
         all_pops.append(pops)
+
+    xwalk_ids = np.concatenate(all_xwalk_ids)
+    xwalk_lat = np.concatenate(all_xwalk_lat)
+    xwalk_lon = np.concatenate(all_xwalk_lon)
     
     if get_aux_files:
         for state in states:
@@ -818,10 +822,7 @@ def main():
             all_work.append(aux_work)
             all_home.append(aux_home)
             all_pops.append(aux_pops)
-
-    xwalk_ids = np.concatenate(all_xwalk_ids)
-    xwalk_lat = np.concatenate(all_xwalk_lat)
-    xwalk_lon = np.concatenate(all_xwalk_lon)
+    
     work = np.concatenate(all_work)
     home = np.concatenate(all_home)
     pops = np.concatenate(all_pops)
